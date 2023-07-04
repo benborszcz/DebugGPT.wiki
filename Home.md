@@ -1,0 +1,41 @@
+# Welcome to the DebugGPT wiki!
+
+DebugGPT is a Python-based debugging tool that leverages OpenAI's GPT-3.5 model to help debug Python scripts. It analyzes error codes, identifies the files involved, and explains the error in natural language. It also provides a step-by-step plan to solve the problem, generates the necessary code to fix the error, and applies the changes to the script. After applying the changes, DebugGPT will re-run the script to check if the changes have improved the script or solved the errors.
+
+## Getting Started
+
+### Prerequisites
+
+DebugGPT requires Python 3.6 or later. 
+
+### Installation
+
+You can install DebugGPT by cloning the repository and running pip install:
+
+```bash
+git clone https://github.com/benborszcz/DebugGPT.git
+cd DebugGPT
+pip install .
+```
+
+Before you start using DebugGPT, you need to set up your OpenAI API key. Create a `.env` file in the root directory of the project and add your OpenAI API key like this:
+
+```bash
+OPENAI_API_KEY=your-api-key-here
+```
+
+## Usage
+
+To use DebugGPT, simply run the `dgpt` command followed by the path to the Python script you want to debug:
+
+```bash
+dgpt script.py
+```
+
+DebugGPT will run the script, analyze any errors that occur, and provide a step-by-step plan to fix them. It will then generate the necessary code to fix the errors and apply the changes to the script. After applying the changes, DebugGPT will re-run the script to check if the changes have improved the script or solved the errors.
+
+If the script still contains errors after the changes have been applied, DebugGPT will analyze the new errors and repeat the process. It will continue to do this until all errors have been fixed or the user decides to stop the debugging process.
+
+## Future Developments
+
+We aim to extend DebugGPT's capabilities to handle multiple programming languages including JavaScript, Java, and others. We also plan to incorporate human input for complex problem-solving, enable system-level interactions like installing necessary packages, and add the ability to search the web for solutions and necessary downloads. Speed optimization is also a key focus area in our roadmap.
