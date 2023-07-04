@@ -10,18 +10,22 @@ DebugGPT requires Python 3.6 or later.
 
 ### Installation
 
-You can install DebugGPT by cloning the repository and running pip install:
+DebugGPT requires Python 3.6 or later. You start by cloning the repository:
 
 ```bash
 git clone https://github.com/benborszcz/DebugGPT.git
 cd DebugGPT
-pip install .
 ```
 
 Before you start using DebugGPT, you need to set up your OpenAI API key. Create a `.env` file in the root directory of the project and add your OpenAI API key like this:
 
 ```bash
 OPENAI_API_KEY=your-api-key-here
+```
+
+Now run pip install:
+```bash
+pip install .
 ```
 
 ## Usage
